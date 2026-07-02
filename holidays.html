@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holiday Packages — Travel 247 Vacation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  html {
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+  }
+  .page-hero {
+    scroll-snap-align: start;
+    height: 100vh !important;
+  }
+  .snap-scroller {
+    scroll-snap-type: none !important;
+    height: auto !important;
+    overflow-y: visible !important;
+  }
+  .snap-panel {
+    scroll-snap-align: start;
+    height: 100vh;
+  }
+  .site-footer {
+    scroll-snap-align: start;
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><em>Menu</em></button>
+    <a href="index.html" class="logo"><span class="logo__mark"><svg viewBox="0 0 40 40" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="20" cy="20" r="17"/><path d="M20 5v30M6 20h28" stroke-width="0.6"/></svg></span><span class="logo__text">Travel 247<em>Vacation</em></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="holidays.html" class="is-active">Holidays</a><a href="destinations.html">Destinations</a><a href="visa.html">Visa</a><a href="car-bus.html">Car &amp; Bus</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions"><span class="icon-pill">₹ INR</span><a href="flights.html" class="icon-pill icon-pill--cta">Book now</a></div>
+  </div>
+</header>
+
+<section class="page-hero" style="height:52vh; min-height:380px;">
+  <div class="page-hero__media">
+    <video autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover;" poster="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1800&auto=format&fit=crop">
+      <source src="https://assets.mixkit.co/videos/1564/1564-720.mp4" type="video/mp4">
+    </video>
+    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1800&auto=format&fit=crop" alt="Holiday packages" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+  </div>
+  <div class="page-hero__scrim" style="background:linear-gradient(180deg, rgba(11,9,6,.65) 0%, rgba(11,9,6,.3) 30%, rgba(11,9,6,.3) 50%, rgba(11,9,6,.92) 100%);"></div>
+  <div class="page-hero__content" style="padding-bottom:48px;">
+    <p class="eyebrow">Curated, down to the last transfer</p>
+    <h1>Holiday<br><em>packages</em></h1>
+    <p>Scroll to move through each package — the image drifts as you go.</p>
+  </div>
+</section>
+
+<div class="snap-scroller" id="snapScroller">
+  <article class="snap-panel">
+    <div class="snap-panel__bg" data-parallax>
+      <video autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover;" poster="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1800&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/1564/1564-720.mp4" type="video/mp4">
+      </video>
+      <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1800&auto=format&fit=crop" alt="Goa Diaries" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+    </div>
+    <div class="snap-panel__content">
+      <p class="eyebrow">⭐ Recommended · 6N / 7D</p>
+      <h2>Goa Diaries</h2>
+      <p>Beach shacks, sunset cruises and the kind of slow mornings that make a week feel like a season.</p>
+      <span class="snap-panel__price">₹62,999 <small style="font-size:13px; color:var(--ivory-faint);">per person</small></span>
+      <div class="stack__tags" style="margin-bottom:20px;"><span>Meals</span><span>Transfer</span><span>Hotel</span><span>Flights</span><span>Bus</span><span>Sightseeing</span></div>
+      <div class="stack__actions"><a href="contact.html" class="btn btn--solid">View details</a><a href="contact.html" class="btn btn--ghost">Enquire</a></div>
+    </div>
+  </article>
+
+  <article class="snap-panel">
+    <div class="snap-panel__bg" data-parallax>
+      <video autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover;" poster="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=1800&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/4366/4366-720.mp4" type="video/mp4">
+      </video>
+      <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=1800&auto=format&fit=crop" alt="Manali" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+    </div>
+    <div class="snap-panel__content">
+      <p class="eyebrow">⭐ Recommended · 2N / 3D</p>
+      <h2>Manali</h2>
+      <p>Snow peaks, pine valleys and a cable car ride you'll be describing for months.</p>
+      <span class="snap-panel__price">₹10,000 <small style="font-size:13px; color:var(--ivory-faint);">per person</small></span>
+      <div class="stack__tags" style="margin-bottom:20px;"><span>Meals</span><span>Hotel</span><span>Flights</span><span>Activities</span><span>Guide</span></div>
+      <div class="stack__actions"><a href="contact.html" class="btn btn--solid">View details</a><a href="contact.html" class="btn btn--ghost">Enquire</a></div>
+    </div>
+  </article>
+
+  <article class="snap-panel">
+    <div class="snap-panel__bg" data-parallax>
+      <video autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover;" poster="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1800&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/41378/41378-720.mp4" type="video/mp4">
+      </video>
+      <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1800&auto=format&fit=crop" alt="Kashmir" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+    </div>
+    <div class="snap-panel__content">
+      <p class="eyebrow">⭐ Recommended · 5N / 6D</p>
+      <h2>Kashmir Escape</h2>
+      <p>Houseboats on Dal Lake, Mughal gardens and a day trip to Gulmarg's gondola.</p>
+      <span class="snap-panel__price">₹24,999 <small style="font-size:13px; color:var(--ivory-faint);">per person</small></span>
+      <div class="stack__tags" style="margin-bottom:20px;"><span>Meals</span><span>Houseboat</span><span>Flights</span><span>Sightseeing</span></div>
+      <div class="stack__actions"><a href="contact.html" class="btn btn--solid">View details</a><a href="contact.html" class="btn btn--ghost">Enquire</a></div>
+    </div>
+  </article>
+
+  <article class="snap-panel">
+    <div class="snap-panel__bg" data-parallax>
+      <video autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover;" poster="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1800&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/49837/49837-720.mp4" type="video/mp4">
+      </video>
+      <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1800&auto=format&fit=crop" alt="Maldives" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+    </div>
+    <div class="snap-panel__content">
+      <p class="eyebrow">⭐ Recommended · 4N / 5D</p>
+      <h2>Maldives Retreat</h2>
+      <p>Overwater villas, glass-floor sundecks, and a private sandbank dinner on your last night.</p>
+      <span class="snap-panel__price">₹10,000 <small style="font-size:13px; color:var(--ivory-faint);">per person</small></span>
+      <div class="stack__tags" style="margin-bottom:20px;"><span>Meals</span><span>Villa</span><span>Transfers</span><span>Snorkelling</span></div>
+      <div class="stack__actions"><a href="contact.html" class="btn btn--solid">View details</a><a href="contact.html" class="btn btn--ghost">Enquire</a></div>
+    </div>
+  </article>
+</div>
+
+<!-- Video showcase cards -->
+<section class="section">
+  <div class="section__head">
+    <p class="eyebrow">See it in motion</p>
+    <h2 class="serif-h2">Watch before<br><em>you book</em></h2>
+    <p class="section__lede">Real footage from the places we send you.</p>
+  </div>
+  <div class="grid-3" id="videoShowcase">
+    <div class="video-card">
+      <video muted loop playsinline poster="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=900&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/1564/1564-720.mp4" type="video/mp4">
+      </video>
+      <button class="video-card__play" aria-label="Play Goa preview">▶</button>
+      <span class="video-card__label">Goa · Beaches</span>
+    </div>
+    <div class="video-card">
+      <video muted loop playsinline poster="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=900&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/41378/41378-720.mp4" type="video/mp4">
+      </video>
+      <button class="video-card__play" aria-label="Play Kerala preview">▶</button>
+      <span class="video-card__label">Kerala · Backwaters</span>
+    </div>
+    <div class="video-card">
+      <video muted loop playsinline poster="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=900&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/4366/4366-720.mp4" type="video/mp4">
+      </video>
+      <button class="video-card__play" aria-label="Play Manali preview">▶</button>
+      <span class="video-card__label">Manali · Mountains</span>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" id="contact">
+  <div class="footer-contact-strip">
+    <div class="footer-contact-strip__inner">
+      <h3>Get in touch</h3>
+      <p>Ready to plan your next holiday? Reach us through any channel below.</p>
+      <div class="footer-contact-links">
+        <a href="tel:+919200115577" class="footer-contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 9200115577
+        </a>
+        <a href="https://wa.me/919893344999" target="_blank" rel="noopener" class="footer-contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.5-1.5-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5C10.8 8.7 10.3 7.5 10 7c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg>
+          WhatsApp
+        </a>
+        <a href="mailto:info@travel247vacation.com" class="footer-contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+          info@travel247vacation.com
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="site-footer__top">
+    <div class="footer-col footer-col--brand">
+      <a href="index.html" class="logo logo--footer"><span class="logo__mark"><svg viewBox="0 0 40 40" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="20" cy="20" r="17"/><path d="M20 5v30M6 20h28" stroke-width="0.6"/></svg></span><span class="logo__text">Travel 247<em>Vacation</em></span></a>
+      <p>Flights, hotels, buses, holidays, visa and car rentals, planned properly.</p>
+    </div>
+    <div class="footer-col"><h5>Explore</h5><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="destinations.html">Destinations</a><a href="visa.html">Visa</a></div>
+    <div class="footer-col"><h5>Contact us</h5><a href="tel:+919200115577">Toll free: +91 9200115577</a><p>Head Office: Ghitorni, New Delhi – 110030</p></div>
+    <div class="footer-col"><h5>Newsletter</h5><form class="footer-news" onsubmit="return false;"><input type="email" placeholder="Email address" required><button type="submit">→</button><span class="footer-news__msg"></span></form></div>
+  </div>
+  <div class="site-footer__bottom"><span>© 2026 Travel 247 Vacation.</span><span>Designed with intent.</span></div>
+</footer>
+
+<a class="whatsapp-fab" href="https://wa.me/919893344999" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.5-1.5-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5C10.8 8.7 10.3 7.5 10 7c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg></a>
+
+<script src="main.js"></script>
+<script>
+  // Parallax drift for scroll-snap holiday panels
+  window.addEventListener('scroll', () => {
+    document.querySelectorAll('.snap-panel').forEach(panel => {
+      const rect = panel.getBoundingClientRect();
+      const bg = panel.querySelector('[data-parallax]');
+      if (bg) {
+        const offset = rect.top * 0.15;
+        bg.style.transform = `translateY(${offset}px)`;
+      }
+    });
+  }, { passive: true });
+
+  // Auto-play videos in snap panels when visible
+  const panelVideos = document.querySelectorAll('.snap-panel video');
+  panelVideos.forEach(v => {
+    v.addEventListener('playing', () => { v.style.zIndex = '1'; });
+  });
+</script>
+</body>
+</html>

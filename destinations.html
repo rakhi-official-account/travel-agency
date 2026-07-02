@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinations — Travel 247 Vacation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><em>Menu</em></button>
+    <a href="index.html" class="logo">
+      <span class="logo__mark"><svg viewBox="0 0 40 40" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="20" cy="20" r="17"/><path d="M20 5v30M6 20h28" stroke-width="0.6"/></svg></span>
+      <span class="logo__text">Travel 247<em>Vacation</em></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="flights.html">Flights</a>
+      <a href="hotels.html">Hotels</a>
+      <a href="holidays.html">Holidays</a>
+      <a href="destinations.html" class="is-active">Destinations</a>
+      <a href="visa.html">Visa</a>
+      <a href="car-bus.html">Car &amp; Bus</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions"><span class="icon-pill">₹ INR</span><a href="flights.html" class="icon-pill icon-pill--cta">Book now</a></div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero__media"><img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=1800&auto=format&fit=crop" alt="Destinations"></div>
+  <div class="page-hero__scrim"></div>
+  <div class="page-hero__content">
+    <p class="eyebrow">Every place we send you</p>
+    <h1>Destinations<br><em>near and far</em></h1>
+    <p>Hover a card to preview it in motion. Filter by region to narrow the list.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="filter-bar">
+    <button class="is-active" data-filter="all">All</button>
+    <button data-filter="india">India</button>
+    <button data-filter="international">International</button>
+    <button data-filter="beach">Beach</button>
+    <button data-filter="mountains">Mountains</button>
+  </div>
+
+  <div class="dest-grid">
+    <a class="dest-card dest-card--tall" href="destination-detail.html" data-cat="india mountains">
+      <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=900&auto=format&fit=crop" alt="Dal Lake, Kashmir">
+      <span class="dest-card__tags"><span>Houseboats</span><span>Snow</span></span>
+      <span class="dest-card__name">Kashmir</span><span class="dest-card__price">From ₹3,999</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="india">
+      <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=800&auto=format&fit=crop" alt="Kerala backwaters">
+      <span class="dest-card__tags"><span>Backwaters</span></span>
+      <span class="dest-card__name">Kerala</span><span class="dest-card__price">From ₹19,999</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="india">
+      <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=800&auto=format&fit=crop" alt="Delhi">
+      <span class="dest-card__tags"><span>Heritage</span></span>
+      <span class="dest-card__name">Delhi</span><span class="dest-card__price">From ₹3,999</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="india mountains">
+      <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=800&auto=format&fit=crop" alt="Manali">
+      <span class="dest-card__tags"><span>Snow</span></span>
+      <span class="dest-card__name">Manali</span><span class="dest-card__price">From ₹3,999</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="india">
+      <img src="https://images.unsplash.com/photo-1575550959106-5a7defe28b56?q=80&w=800&auto=format&fit=crop" alt="Jim Corbett">
+      <span class="dest-card__tags"><span>Wildlife</span></span>
+      <span class="dest-card__name">Jim Corbett</span><span class="dest-card__price">From ₹3,999</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="india">
+      <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=800&auto=format&fit=crop" alt="Jaipur">
+      <span class="dest-card__tags"><span>Forts</span></span>
+      <span class="dest-card__name">Jaipur</span><span class="dest-card__price">From ₹3,999</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="india beach">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop" alt="Goa">
+      <span class="dest-card__tags"><span>Beaches</span></span>
+      <span class="dest-card__name">Goa</span><span class="dest-card__price">From ₹3,999</span>
+    </a>
+    <a class="dest-card dest-card--tall" href="destination-detail.html" data-cat="international beach">
+      <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=900&auto=format&fit=crop" alt="Maldives">
+      <span class="dest-card__tags"><span>Overwater villas</span></span>
+      <span class="dest-card__name">Maldives</span><span class="dest-card__price">From ₹10,000</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="international beach">
+      <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?q=80&w=800&auto=format&fit=crop" alt="Thailand">
+      <span class="dest-card__tags"><span>Islands</span></span>
+      <span class="dest-card__name">Thailand</span><span class="dest-card__price">From ₹10,000</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="international">
+      <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?q=80&w=800&auto=format&fit=crop" alt="Cambodia">
+      <span class="dest-card__tags"><span>Temples</span></span>
+      <span class="dest-card__name">Cambodia</span><span class="dest-card__price">From ₹10,000</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="international">
+      <img src="https://images.unsplash.com/photo-1563297650-3d8c1391a3dd?q=80&w=800&auto=format&fit=crop" alt="Sri Lanka Nine Arch Bridge">
+      <span class="dest-card__tags"><span>Scenic</span></span>
+      <span class="dest-card__name">Sri Lanka</span><span class="dest-card__price">From ₹10,000</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="international beach">
+      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=800&auto=format&fit=crop" alt="Bali Beach">
+      <span class="dest-card__tags"><span>Beaches</span></span>
+      <span class="dest-card__name">Bali</span><span class="dest-card__price">From ₹15,000</span>
+    </a>
+    <a class="dest-card" href="destination-detail.html" data-cat="international">
+      <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=800&auto=format&fit=crop" alt="Singapore">
+      <span class="dest-card__tags"><span>Skyline</span></span>
+      <span class="dest-card__name">Singapore</span><span class="dest-card__price">From ₹10,000</span>
+    </a>
+  </div>
+</section>
+
+<footer class="site-footer" id="contact">
+  <div class="site-footer__top">
+    <div class="footer-col footer-col--brand">
+      <a href="index.html" class="logo logo--footer"><span class="logo__mark"><svg viewBox="0 0 40 40" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="20" cy="20" r="17"/><path d="M20 5v30M6 20h28" stroke-width="0.6"/></svg></span><span class="logo__text">Travel 247<em>Vacation</em></span></a>
+      <p>Flights, hotels, buses, holidays, visa and car rentals, planned properly.</p>
+      <nav class="footer-social"><a href="https://www.facebook.com/" target="_blank" rel="noopener">FB</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">IG</a><a href="https://twitter.com/" target="_blank" rel="noopener">X</a></nav>
+    </div>
+    <div class="footer-col"><h5>Explore</h5><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="holidays.html">Holidays</a><a href="visa.html">Visa</a></div>
+    <div class="footer-col"><h5>Contact us</h5><a href="tel:+919200115577">Toll free: +91 9200115577</a><p>Head Office: Ghitorni, New Delhi – 110030</p></div>
+    <div class="footer-col"><h5>Newsletter</h5><form class="footer-news" onsubmit="return false;"><input type="email" placeholder="Email address" required><button type="submit">→</button><span class="footer-news__msg"></span></form></div>
+  </div>
+  <div class="site-footer__bottom"><span>© 2026 Travel 247 Vacation.</span><span>Designed with intent.</span></div>
+</footer>
+
+<a class="whatsapp-fab" href="https://wa.me/919893344999" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.5-1.5-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5C10.8 8.7 10.3 7.5 10 7c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg></a>
+
+<script src="main.js"></script>
+</body>
+</html>

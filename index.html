@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel 247 Vacation — Journeys Worth Telling</title>
+<meta name="description" content="Flights, hotels, buses, holidays, visa and car rentals — Travel 247 Vacation plans journeys across India and the world.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════
+     CURTAIN PRELOADER (Wavebird-inspired)
+     ═══════════════════════════════════════════════════ -->
+<div class="preloader" id="preloader">
+  <div class="preloader__curtain preloader__curtain--left"></div>
+  <div class="preloader__curtain preloader__curtain--right"></div>
+  <div class="preloader__center">
+    <div class="preloader__brand">Travel 247<em>Vacation</em></div>
+    <div class="preloader__bar"><div class="preloader__fill"></div></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     HEADER
+     ═══════════════════════════════════════════════════ -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><em>Menu</em></button>
+    <a href="index.html" class="logo"><span class="logo__mark"><svg viewBox="0 0 40 40" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="20" cy="20" r="17"/><path d="M20 5v30M6 20h28" stroke-width="0.6"/></svg></span><span class="logo__text">Travel 247<em>Vacation</em></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="is-active">Home</a><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="holidays.html">Holidays</a><a href="destinations.html">Destinations</a><a href="visa.html">Visa</a><a href="car-bus.html">Car &amp; Bus</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions"><span class="icon-pill">₹ INR</span><a href="flights.html" class="icon-pill icon-pill--cta">Book now</a></div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════════
+     HERO — Full-screen video + giant animated title
+     ═══════════════════════════════════════════════════ -->
+<section class="hero" id="top">
+  <div class="hero__media">
+    <img id="heroFallbackImg" src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1800&auto=format&fit=crop" alt="Taj Mahal at sunrise, Agra, India">
+    <video class="hero__video" id="heroVideo" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1800&auto=format&fit=crop">
+      <source src="https://assets.mixkit.co/videos/1564/1564-720.mp4" type="video/mp4">
+      <source src="https://assets.mixkit.co/videos/1085/1085-360.mp4" type="video/mp4">
+    </video>
+    <div class="hero__scrim"></div>
+  </div>
+
+  <!-- Giant display title (Wavebird-style) -->
+  <div class="hero__display-title" id="heroDisplayTitle" aria-hidden="true">
+    <span class="hero-letter" style="transition-delay:.1s">T</span><span class="hero-letter" style="transition-delay:.15s">r</span><span class="hero-letter" style="transition-delay:.2s">a</span><span class="hero-letter" style="transition-delay:.25s">v</span><span class="hero-letter" style="transition-delay:.3s">e</span><span class="hero-letter" style="transition-delay:.35s">l</span><span class="hero-letter" style="transition-delay:.45s">&nbsp;</span><span class="hero-letter" style="transition-delay:.5s">2</span><span class="hero-letter" style="transition-delay:.55s">4</span><span class="hero-letter" style="transition-delay:.6s">7</span>
+  </div>
+
+  <button class="hero__sound" id="heroSound" aria-label="Toggle video sound">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9v6h4l5 4V5L8 9H4z"/><line x1="17" y1="8" x2="22" y2="16"/><line x1="22" y1="8" x2="17" y2="16"/></svg>
+  </button>
+
+  <span class="hero__scroll hero__scroll--l">Scroll down</span>
+  <span class="hero__scroll hero__scroll--r">Scroll down</span>
+
+  <div class="hero__tagline">
+    <p class="hero__eyebrow">Since 2015 · Flights · Hotels · Holidays · Visa</p>
+    <h1>Making your travels<br>feel like home.</h1>
+    <div class="hero__tagline-foot">
+      <span class="hero__rule"></span>
+      <button class="hero__scroll-cue" id="scrollCue">Begin scrolling</button>
+    </div>
+  </div>
+
+  <div class="booker" id="services">
+    <div class="booker__tabs" role="tablist">
+      <button class="booker__tab is-active" data-tab="flight">Flight</button>
+      <button class="booker__tab" data-tab="hotel">Hotel</button>
+      <button class="booker__tab" data-tab="bus">Bus</button>
+      <button class="booker__tab" data-tab="holiday">Holidays</button>
+      <button class="booker__tab" data-tab="visa">Visa</button>
+      <button class="booker__tab" data-tab="car">Car</button>
+    </div>
+    <form class="booker__panel is-active" data-panel="flight">
+      <div class="booker__field"><label>From</label><strong>DEL <small>Indira Gandhi Intl</small></strong></div>
+      <button type="button" class="booker__swap" aria-label="Swap">⇄</button>
+      <div class="booker__field"><label>To</label><strong>BOM <small>Chhatrapati Shivaji</small></strong></div>
+      <div class="booker__field"><label>Depart</label><strong>18 Jul <small>Saturday</small></strong></div>
+      <div class="booker__field"><label>Travellers</label><strong>1 Adult <small>Economy</small></strong></div>
+      <button type="submit" class="booker__submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+    </form>
+    <form class="booker__panel" data-panel="hotel">
+      <div class="booker__field"><label>City</label><strong>New Delhi <small>110048</small></strong></div>
+      <div class="booker__field"><label>Check in</label><strong>18 Jul <small>Sat</small></strong></div>
+      <div class="booker__field"><label>Check out</label><strong>20 Jul <small>Mon</small></strong></div>
+      <div class="booker__field"><label>Guests</label><strong>2 Adults <small>1 Room</small></strong></div>
+      <button type="submit" class="booker__submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+    </form>
+    <form class="booker__panel" data-panel="bus">
+      <div class="booker__field"><label>From</label><strong>Delhi</strong></div>
+      <button type="button" class="booker__swap" aria-label="Swap">⇄</button>
+      <div class="booker__field"><label>To</label><strong>Lucknow</strong></div>
+      <div class="booker__field"><label>Depart</label><strong>18 Jul <small>Sat</small></strong></div>
+      <button type="submit" class="booker__submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+    </form>
+    <form class="booker__panel" data-panel="holiday">
+      <div class="booker__field"><label>Destination</label><strong>Goa <small>or anywhere</small></strong></div>
+      <div class="booker__field"><label>Duration</label><strong>3–7 Days</strong></div>
+      <div class="booker__field"><label>Travellers</label><strong>2 Adults</strong></div>
+      <button type="submit" class="booker__submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+    </form>
+    <form class="booker__panel" data-panel="visa">
+      <div class="booker__field"><label>Country</label><strong>United Kingdom</strong></div>
+      <div class="booker__field"><label>Visa type</label><strong>Business</strong></div>
+      <div class="booker__field"><label>Travel date</label><strong>30 Jul</strong></div>
+      <button type="submit" class="booker__submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+    </form>
+    <form class="booker__panel" data-panel="car">
+      <div class="booker__field"><label>Pick-up</label><strong>Delhi</strong></div>
+      <div class="booker__field"><label>Drop</label><strong>Noida</strong></div>
+      <div class="booker__field"><label>Date</label><strong>18 Jul</strong></div>
+      <button type="submit" class="booker__submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+    </form>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     MARQUEE
+     ═══════════════════════════════════════════════════ -->
+<div class="marquee">
+  <div class="marquee__track">
+    <span>Kashmir</span><span>·</span><span>Goa</span><span>·</span><span>Kerala</span><span>·</span><span>Leh Ladakh</span><span>·</span><span>Rajasthan</span><span>·</span><span>Maldives</span><span>·</span><span>Thailand</span><span>·</span><span>Singapore</span><span>·</span>
+    <span>Kashmir</span><span>·</span><span>Goa</span><span>·</span><span>Kerala</span><span>·</span><span>Leh Ladakh</span><span>·</span><span>Rajasthan</span><span>·</span><span>Maldives</span><span>·</span><span>Thailand</span><span>·</span><span>Singapore</span><span>·</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     COLLECTION INDEX (hover cross-fade)
+     ═══════════════════════════════════════════════════ -->
+<section class="collection" aria-label="The collection">
+  <div class="collection__head">
+    <p class="eyebrow">The Collection</p>
+    <h2 class="serif-h2">Eight places<br><em>worth the trip</em></h2>
+  </div>
+  <div class="collection__body">
+    <ul class="collection__list" id="collectionList">
+      <li class="collection__item is-active" data-img="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1600&auto=format&fit=crop" data-price="From ₹3,999" data-tag="Houseboats · Snow"><span class="collection__index">01</span><span class="collection__name">Kashmir</span></li>
+      <li class="collection__item" data-img="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1600&auto=format&fit=crop" data-price="From ₹19,999" data-tag="Backwaters · Spice hills"><span class="collection__index">02</span><span class="collection__name">Kerala</span></li>
+      <li class="collection__item" data-img="https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=1600&auto=format&fit=crop" data-price="From ₹29,999" data-tag="Forts · Desert camps"><span class="collection__index">03</span><span class="collection__name">Rajasthan</span></li>
+      <li class="collection__item" data-img="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1600&auto=format&fit=crop" data-price="From ₹3,999" data-tag="Beaches · Nightlife"><span class="collection__index">04</span><span class="collection__name">Goa</span></li>
+      <li class="collection__item" data-img="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=1600&auto=format&fit=crop" data-price="From ₹3,999" data-tag="Snow peaks · Valleys"><span class="collection__index">05</span><span class="collection__name">Manali</span></li>
+      <li class="collection__item" data-img="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1600&auto=format&fit=crop" data-price="From ₹10,000" data-tag="Overwater villas"><span class="collection__index">06</span><span class="collection__name">Maldives</span></li>
+      <li class="collection__item" data-img="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?q=80&w=1600&auto=format&fit=crop" data-price="From ₹10,000" data-tag="Islands · Coastline"><span class="collection__index">07</span><span class="collection__name">Thailand</span></li>
+      <li class="collection__item" data-img="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=1600&auto=format&fit=crop" data-price="From ₹10,000" data-tag="Skyline · City"><span class="collection__index">08</span><span class="collection__name">Singapore</span></li>
+    </ul>
+    <div class="collection__frame">
+      <img id="collectionImg" src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1600&auto=format&fit=crop" alt="Selected destination">
+      <div class="collection__frame-scrim"></div>
+      <div class="collection__frame-info">
+        <span class="collection__frame-tag" id="collectionTag">Houseboats · Snow</span>
+        <span class="collection__frame-price" id="collectionPrice">From ₹3,999</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     STACK SCROLL JOURNEYS
+     ═══════════════════════════════════════════════════ -->
+<section class="stack" aria-label="Featured journeys">
+  <div class="stack__panel" style="--i:1;">
+    <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1800&auto=format&fit=crop" alt="Dal Lake houseboats, Kashmir">
+    <span class="stack__scroll stack__scroll--l">Scroll down</span><span class="stack__scroll stack__scroll--r">Scroll down</span>
+    <div class="stack__content">
+      <div class="stack__tags"><span>Kashmir</span><span>Houseboats</span><span>7 Days</span></div>
+      <h3>The valley of dreams</h3>
+      <p>Dal Lake at sunrise, saffron fields in bloom, and snow-lit peaks framing every window of your houseboat.</p>
+      <div class="stack__actions"><a href="destinations.html" class="btn btn--solid">View package ↗</a><a href="contact.html" class="btn btn--ghost">Enquire</a></div>
+    </div>
+  </div>
+  <div class="stack__panel" style="--i:2;">
+    <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=1800&auto=format&fit=crop" alt="Jaipur, Rajasthan">
+    <span class="stack__scroll stack__scroll--l">Scroll down</span><span class="stack__scroll stack__scroll--r">Scroll down</span>
+    <div class="stack__content">
+      <div class="stack__tags"><span>Rajasthan</span><span>Forts &amp; Palaces</span><span>6 Days</span></div>
+      <h3>Land of kings</h3>
+      <p>Amber forts at golden hour, desert camps under open sky, and a city that turns pink at dusk.</p>
+      <div class="stack__actions"><a href="destinations.html" class="btn btn--solid">View package ↗</a><a href="contact.html" class="btn btn--ghost">Enquire</a></div>
+    </div>
+  </div>
+  <div class="stack__panel" style="--i:3;">
+    <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1800&auto=format&fit=crop" alt="Maldives overwater villas">
+    <span class="stack__scroll stack__scroll--l">Scroll down</span><span class="stack__scroll stack__scroll--r">Scroll down</span>
+    <div class="stack__content">
+      <div class="stack__tags"><span>Maldives</span><span>Overwater Villas</span><span>5 Days</span></div>
+      <h3>Beyond the horizon</h3>
+      <p>Glass floors over coral reefs, private sandbanks, and water so clear it forgets to have a colour.</p>
+      <div class="stack__actions"><a href="destinations.html" class="btn btn--solid">View package ↗</a><a href="contact.html" class="btn btn--ghost">Enquire</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     INTERACTIVE DESTINATION SHOWCASE (replaces airplane)
+     ═══════════════════════════════════════════════════ -->
+<section class="showcase" id="showcase">
+  <div class="showcase__inner">
+    <div class="showcase__header">
+      <p class="eyebrow">Explore in detail</p>
+      <h2 class="serif-h2">Our signature<br><em>destinations</em></h2>
+    </div>
+
+    <div class="showcase__tabs" id="showcaseTabs">
+      <button class="showcase__tab is-active" data-showcase="kashmir">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        Kashmir
+      </button>
+      <button class="showcase__tab" data-showcase="maldives">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        Maldives
+      </button>
+      <button class="showcase__tab" data-showcase="rajasthan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        Rajasthan
+      </button>
+    </div>
+
+    <!-- Kashmir -->
+    <div class="showcase__stage" id="showcase-kashmir" data-showcase-panel="kashmir">
+      <div class="showcase__visual">
+        <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=1200&auto=format&fit=crop" alt="Kashmir, Dal Lake">
+        <div class="showcase__pins">
+          <div class="showcase__pin" style="left:25%; top:35%;">
+            <div class="showcase__pin-icon">+</div>
+            <div class="showcase__pin-pulse"></div>
+            <div class="showcase__pin-card">
+              <img src="https://images.unsplash.com/photo-1597074866923-dc0589150458?q=80&w=400&auto=format&fit=crop" alt="Houseboat interior">
+              <span>Luxury Houseboat · Dal Lake</span>
+            </div>
+          </div>
+          <div class="showcase__pin" style="left:65%; top:55%;">
+            <div class="showcase__pin-icon">+</div>
+            <div class="showcase__pin-pulse"></div>
+            <div class="showcase__pin-card">
+              <img src="https://images.unsplash.com/photo-1585136917228-5b1e9a0ccabb?q=80&w=400&auto=format&fit=crop" alt="Shikara ride">
+              <span>Shikara Ride · Morning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="showcase__details">
+        <h3>Kashmir</h3>
+        <p class="showcase__desc">The crown jewel of India, Kashmir captivates with its pristine valleys, snow-draped mountains, and the legendary Dal Lake — an experience that stays with you forever.</p>
+        <div class="showcase__specs">
+          <div class="showcase__spec-group">
+            <h5>Trip Details</h5>
+            <div class="showcase__spec-row"><span>Duration</span><span>7 Days / 6 Nights</span></div>
+            <div class="showcase__spec-row"><span>Best Season</span><span>April – October</span></div>
+            <div class="showcase__spec-row"><span>Starting From</span><span>₹32,999 per person</span></div>
+            <div class="showcase__spec-row"><span>Accommodation</span><span>Houseboat + Heritage Hotel</span></div>
+          </div>
+          <div class="showcase__spec-group">
+            <h5>Highlights</h5>
+            <div class="showcase__spec-row"><span>Gulmarg</span><span>Gondola & Skiing</span></div>
+            <div class="showcase__spec-row"><span>Pahalgam</span><span>River rafting & Treks</span></div>
+            <div class="showcase__spec-row"><span>Sonmarg</span><span>Thajiwas Glacier</span></div>
+            <div class="showcase__spec-row"><span>Srinagar</span><span>Mughal Gardens & Shikara</span></div>
+          </div>
+        </div>
+        <div class="showcase__cta">
+          <a href="destinations.html" class="btn btn--solid">Book this trip</a>
+          <a href="contact.html" class="btn btn--ghost">Enquire now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Maldives -->
+    <div class="showcase__stage" id="showcase-maldives" data-showcase-panel="maldives" style="display:none;">
+      <div class="showcase__visual">
+        <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200&auto=format&fit=crop" alt="Maldives overwater villa">
+        <div class="showcase__pins">
+          <div class="showcase__pin" style="left:40%; top:30%;">
+            <div class="showcase__pin-icon">+</div>
+            <div class="showcase__pin-pulse"></div>
+            <div class="showcase__pin-card">
+              <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=400&auto=format&fit=crop" alt="Overwater villa">
+              <span>Overwater Villa · Sunset view</span>
+            </div>
+          </div>
+          <div class="showcase__pin" style="left:70%; top:60%;">
+            <div class="showcase__pin-icon">+</div>
+            <div class="showcase__pin-pulse"></div>
+            <div class="showcase__pin-card">
+              <img src="https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=400&auto=format&fit=crop" alt="Coral reef snorkeling">
+              <span>Coral Reef · Snorkeling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="showcase__details">
+        <h3>Maldives</h3>
+        <p class="showcase__desc">A paradise of crystal-clear lagoons, powder-white sandbanks, and overwater villas that make every sunrise and sunset feel like a private performance.</p>
+        <div class="showcase__specs">
+          <div class="showcase__spec-group">
+            <h5>Trip Details</h5>
+            <div class="showcase__spec-row"><span>Duration</span><span>5 Days / 4 Nights</span></div>
+            <div class="showcase__spec-row"><span>Best Season</span><span>November – April</span></div>
+            <div class="showcase__spec-row"><span>Starting From</span><span>₹89,999 per person</span></div>
+            <div class="showcase__spec-row"><span>Accommodation</span><span>Overwater Villa + Beach Villa</span></div>
+          </div>
+          <div class="showcase__spec-group">
+            <h5>Highlights</h5>
+            <div class="showcase__spec-row"><span>Snorkeling</span><span>Coral reefs & Marine life</span></div>
+            <div class="showcase__spec-row"><span>Sunset Cruise</span><span>Private dolphin watching</span></div>
+            <div class="showcase__spec-row"><span>Spa</span><span>Overwater treatment rooms</span></div>
+            <div class="showcase__spec-row"><span>Dining</span><span>Underwater restaurant</span></div>
+          </div>
+        </div>
+        <div class="showcase__cta">
+          <a href="destinations.html" class="btn btn--solid">Book this trip</a>
+          <a href="contact.html" class="btn btn--ghost">Enquire now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rajasthan -->
+    <div class="showcase__stage" id="showcase-rajasthan" data-showcase-panel="rajasthan" style="display:none;">
+      <div class="showcase__visual">
+        <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=1200&auto=format&fit=crop" alt="Rajasthan, Jaipur">
+        <div class="showcase__pins">
+          <div class="showcase__pin" style="left:30%; top:40%;">
+            <div class="showcase__pin-icon">+</div>
+            <div class="showcase__pin-pulse"></div>
+            <div class="showcase__pin-card">
+              <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=400&auto=format&fit=crop" alt="Amber Fort">
+              <span>Amber Fort · Jaipur</span>
+            </div>
+          </div>
+          <div class="showcase__pin" style="left:72%; top:50%;">
+            <div class="showcase__pin-icon">+</div>
+            <div class="showcase__pin-pulse"></div>
+            <div class="showcase__pin-card">
+              <img src="https://images.unsplash.com/photo-1524613032530-449a5d94c285?q=80&w=400&auto=format&fit=crop" alt="Desert camp">
+              <span>Desert Camp · Jaisalmer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="showcase__details">
+        <h3>Rajasthan</h3>
+        <p class="showcase__desc">Land of kings, forts, and golden deserts — Rajasthan paints every horizon in amber and rose, offering a cultural odyssey like no other.</p>
+        <div class="showcase__specs">
+          <div class="showcase__spec-group">
+            <h5>Trip Details</h5>
+            <div class="showcase__spec-row"><span>Duration</span><span>6 Days / 5 Nights</span></div>
+            <div class="showcase__spec-row"><span>Best Season</span><span>October – March</span></div>
+            <div class="showcase__spec-row"><span>Starting From</span><span>₹29,999 per person</span></div>
+            <div class="showcase__spec-row"><span>Accommodation</span><span>Heritage Haveli + Desert Camp</span></div>
+          </div>
+          <div class="showcase__spec-group">
+            <h5>Highlights</h5>
+            <div class="showcase__spec-row"><span>Jaipur</span><span>Amber Fort & Hawa Mahal</span></div>
+            <div class="showcase__spec-row"><span>Udaipur</span><span>Lake Palace & Boat ride</span></div>
+            <div class="showcase__spec-row"><span>Jaisalmer</span><span>Dune Safari & Night camp</span></div>
+            <div class="showcase__spec-row"><span>Jodhpur</span><span>Mehrangarh Fort & Blue City</span></div>
+          </div>
+        </div>
+        <div class="showcase__cta">
+          <a href="destinations.html" class="btn btn--solid">Book this trip</a>
+          <a href="contact.html" class="btn btn--ghost">Enquire now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     EXCLUSIVE DEALS
+     ═══════════════════════════════════════════════════ -->
+<section class="section deals">
+  <div class="section__head">
+    <p class="eyebrow">Offers, curated</p>
+    <h2 class="serif-h2">Exclusive deals<br><em>worth packing for</em></h2>
+    <a href="holidays.html" class="text-link">View all offers →</a>
+  </div>
+  <div class="grid-4 deals__grid">
+    <article class="deal-card deal-card--wide"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1200&auto=format&fit=crop" alt="Travel insurance"><div class="deal-card__body"><span class="tag">Best offer</span><h3>Complimentary travel insurance</h3><p>Medical emergencies, trip cancellation and baggage loss covered up to ₹5 Lakh on every eligible booking.</p></div></article>
+    <article class="deal-card"><img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?q=80&w=1000&auto=format&fit=crop" alt="EMI offer"><div class="deal-card__body"><span class="tag">Best offer</span><h3>Zero processing fee + 3 months EMI</h3><p>Book above ₹10,000 with select partner banks, interest-free.</p></div></article>
+    <article class="deal-card"><img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?q=80&w=1000&auto=format&fit=crop" alt="Europe"><div class="deal-card__body"><span class="tag">Package</span><h3>European Grand Adventure</h3><p>2N London · 3N Paris · 1N Geneva · 3N Switzerland, Eurostar included.</p></div></article>
+    <article class="deal-card"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1000&auto=format&fit=crop" alt="Paris"><div class="deal-card__body"><span class="tag">Package</span><h3>European Highlights</h3><p>The same iconic route, a leaner pace, with an expert tour manager throughout.</p></div></article>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     TRENDING ROUTES
+     ═══════════════════════════════════════════════════ -->
+<section class="section routes">
+  <div class="section__head">
+    <p class="eyebrow">Fares dropping this week</p>
+    <h2 class="serif-h2">Trending routes,<br><em>cheap to fly</em></h2>
+    <a href="flights.html" class="text-link">Search all flights →</a>
+  </div>
+  <div class="routes__scroller">
+    <div class="route-card"><span class="route-card__from">Lucknow</span><span class="route-card__arrow">✈</span><span class="route-card__to">Dubai</span><small>LKO → DXB · 23 Apr</small><strong>₹19,999</strong></div>
+    <div class="route-card"><span class="route-card__from">Mumbai</span><span class="route-card__arrow">✈</span><span class="route-card__to">Doha</span><small>BOM → DOH · 23 Apr</small><strong>₹29,999</strong></div>
+    <div class="route-card"><span class="route-card__from">Delhi</span><span class="route-card__arrow">✈</span><span class="route-card__to">Ahmedabad</span><small>DEL → AMD · 15 Apr</small><strong>₹4,999</strong></div>
+    <div class="route-card"><span class="route-card__from">Delhi</span><span class="route-card__arrow">✈</span><span class="route-card__to">Kolkata</span><small>DEL → CCU · 07 May</small><strong>₹5,999</strong></div>
+    <div class="route-card"><span class="route-card__from">Mumbai</span><span class="route-card__arrow">✈</span><span class="route-card__to">Abu Dhabi</span><small>BOM → AUH · 10 Apr</small><strong>₹9,999</strong></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     HOTEL FEATURE (Light section — Wavebird alternation)
+     ═══════════════════════════════════════════════════ -->
+<div class="hotels hotels--light">
+  <div class="hotels__media"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1400&auto=format&fit=crop" alt="Bloom Resort GK2"></div>
+  <div class="hotels__body">
+    <p class="eyebrow">Recommended stay</p>
+    <h2 class="serif-h2">Bloom Resort<br><em>— GK2, New Delhi</em></h2>
+    <p class="hotels__addr">Block E, Greater Kailash II, E-586, New Delhi 110048</p>
+    <div class="hotels__rating"><span class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span> <span>4.5/5 · 4.5 ratings</span></div>
+    <p class="hotels__desc">A quiet address in the capital's diplomatic enclave, close to the city's best markets and a short drive from the airport.</p>
+    <div class="hotels__actions"><a href="hotels.html" class="btn btn--dark-solid">Book now</a><a href="hotels.html" class="btn btn--dark">Browse all hotels</a></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     VIDEO SHOWCASE
+     ═══════════════════════════════════════════════════ -->
+<section class="section why">
+  <div class="section__head">
+    <p class="eyebrow">See it in motion</p>
+    <h2 class="serif-h2">Watch before<br><em>you book</em></h2>
+    <p class="section__lede">Real footage from the places we send you. Tap any clip to play, tap again to pause.</p>
+  </div>
+  <div class="grid-3" id="videoShowcase">
+    <div class="video-card">
+      <video muted loop playsinline poster="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=900&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/1564/1564-720.mp4" type="video/mp4">
+      </video>
+      <button class="video-card__play" aria-label="Play Goa preview">▶</button>
+      <span class="video-card__label">Goa · Beaches</span>
+    </div>
+    <div class="video-card">
+      <video muted loop playsinline poster="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=900&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/41378/41378-720.mp4" type="video/mp4">
+      </video>
+      <button class="video-card__play" aria-label="Play Kerala preview">▶</button>
+      <span class="video-card__label">Kerala · Backwaters</span>
+    </div>
+    <div class="video-card">
+      <video muted loop playsinline poster="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=900&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/4366/4366-720.mp4" type="video/mp4">
+      </video>
+      <button class="video-card__play" aria-label="Play Manali preview">▶</button>
+      <span class="video-card__label">Manali · Mountains</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     WHY US (Light section — Wavebird alternation)
+     ═══════════════════════════════════════════════════ -->
+<section class="section why section--light">
+  <div class="section__head">
+    <p class="eyebrow">The difference</p>
+    <h2 class="serif-h2">Why travellers<br><em>choose us</em></h2>
+  </div>
+  <div class="why__list">
+    <div class="why__item"><span class="why__num">01</span><h3>Effortless booking</h3><p>Flights, hotels and packages in a few clicks, with offers baked in, not bolted on.</p></div>
+    <div class="why__item"><span class="why__num">02</span><h3>Unbeatable prices</h3><p>The lowest fares we can find on hotels, holidays and flights, guaranteed.</p></div>
+    <div class="why__item"><span class="why__num">03</span><h3>Amazing deals</h3><p>Exclusive seasonal offers and cashback, released through the year.</p></div>
+    <div class="why__item"><span class="why__num">04</span><h3>24/7 expert support</h3><p>Real travel experts on call, anytime, anywhere, before and during your trip.</p></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     TESTIMONIALS
+     ═══════════════════════════════════════════════════ -->
+<section class="section testimonials">
+  <div class="section__head">
+    <p class="eyebrow">In their words</p>
+    <h2 class="serif-h2">What our happy<br><em>travellers say</em></h2>
+  </div>
+  <div class="testi__track">
+    <blockquote class="testi-card"><p>"A complex multi-city Europe trip went off without a hitch — smarter routes, cheaper combinations and flexible stays throughout."</p><footer><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" alt="Meera Joshi"><span>Meera Joshi</span></footer></blockquote>
+    <blockquote class="testi-card"><p>"We celebrated our anniversary in Udaipur — the candlelight dinner was handled beautifully, and the tour felt personal from the first stop."</p><footer><img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?q=80&w=200&auto=format&fit=crop" alt="Priya and Sameer"><span>Priya &amp; Sameer Patel</span></footer></blockquote>
+    <blockquote class="testi-card"><p>"Effortless from start to finish. The houseboat was immaculate, and the homestay meals were unforgettable."</p><footer><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop" alt="Aisha Khan"><span>Aisha Khan</span></footer></blockquote>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     CTA NEWSLETTER
+     ═══════════════════════════════════════════════════ -->
+<section class="cta">
+  <h2 class="serif-h2">Join the journey<br><em>before it begins</em></h2>
+  <p>Fares, packages and deals, straight to your inbox, nothing else.</p>
+  <form class="cta__form" onsubmit="return false;"><input type="email" placeholder="Your email address" required><button type="submit">Subscribe</button></form>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     FOOTER (Wavebird editorial-style)
+     ═══════════════════════════════════════════════════ -->
+<footer class="site-footer" id="contact">
+  <!-- Large contact strip (Wavebird-inspired) -->
+  <div class="footer-contact-strip">
+    <div class="footer-contact-strip__inner">
+      <h3>Get in touch</h3>
+      <p>Ready to plan your next journey? Reach us through any channel below.</p>
+      <div class="footer-contact-links">
+        <a href="tel:+919200115577" class="footer-contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 9200115577
+        </a>
+        <a href="https://wa.me/919893344999?text=Hello! I need assistance." target="_blank" rel="noopener" class="footer-contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.5-1.5-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5C10.8 8.7 10.3 7.5 10 7c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg>
+          WhatsApp
+        </a>
+        <a href="mailto:info@travel247vacation.com" class="footer-contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+          info@travel247vacation.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="site-footer__top">
+    <div class="footer-col footer-col--brand">
+      <a href="index.html" class="logo logo--footer"><span class="logo__mark"><svg viewBox="0 0 40 40" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="20" cy="20" r="17"/><path d="M20 5v30M6 20h28" stroke-width="0.6"/></svg></span><span class="logo__text">Travel 247<em>Vacation</em></span></a>
+      <p>Flights, hotels, buses, holidays, visa and car rentals, planned properly, from Baraut to the world.</p>
+      <nav class="footer-social"><a href="https://www.facebook.com/" target="_blank" rel="noopener">FB</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">IG</a><a href="https://twitter.com/" target="_blank" rel="noopener">X</a></nav>
+    </div>
+    <div class="footer-col"><h5>Explore</h5><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="holidays.html">Holidays</a><a href="destinations.html">Destinations</a><a href="visa.html">Visa</a></div>
+    <div class="footer-col"><h5>Contact us</h5><a href="tel:+919200115577">Toll free: +91 9200115577</a><a href="tel:+919300115577">+91 9300115577</a><p>Head Office: 349, 3rd Floor, 100 Feet Road, Ghitorni, New Delhi – 110030</p></div>
+    <div class="footer-col"><h5>Newsletter</h5><p>Subscribe for updates on offers and deals.</p><form class="footer-news" onsubmit="return false;"><input type="email" placeholder="Email address" required><button type="submit">→</button><span class="footer-news__msg"></span></form></div>
+  </div>
+  <div class="site-footer__bottom"><span>© 2026 Travel 247 Vacation. All rights reserved.</span><span>Designed with intent.</span></div>
+</footer>
+
+<a class="whatsapp-fab" href="https://wa.me/919893344999?text=Hello! I need assistance with my booking." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.5-1.5-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5C10.8 8.7 10.3 7.5 10 7c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg>
+</a>
+
+<div class="video-modal" id="videoModal">
+  <div class="video-modal__backdrop" id="modalBackdrop"></div>
+  <div class="video-modal__inner">
+    <button class="video-modal__close" id="closeModal">✕</button>
+    <video id="modalVideo" controls playsinline poster="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1800&auto=format&fit=crop">
+      <source src="https://assets.mixkit.co/videos/49837/49837-720.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
